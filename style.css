@@ -1,0 +1,144 @@
+/* ==========================
+   Algemene body en achtergrond
+========================== */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* donker zwart/grijs */
+    font-family: Arial, sans-serif;
+    color: #f0f0f0;
+}
+
+/* Container */
+#container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+#header {
+    background: linear-gradient(90deg, #b30000, #ff0000);
+    color: #f0f0f0;
+    text-align: center;
+    padding: 30px 0;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+}
+
+#header h1 {
+    margin: 0;
+}
+
+#header p {
+    font-size: 18px;
+}
+
+/* Navigatie */
+#nav {
+    background-color: #1a1a1a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+#nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#nav li {
+    margin: 0;
+}
+
+#nav li a {
+    display: block;
+    color: #f0f0f0;
+    text-align: center;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+#nav li a:hover {
+    background-color: #b30000; /* rood hover */
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Secties */
+section {
+    background-color: #1e1e1e;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-2px);
+}
+
+section img {
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 2px solid #b30000;
+}
+
+/* Sectie titels */
+h2 {
+    color: #b30000;
+    margin-top: 0;
+}
+
+p {
+    line-height: 1.7;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+#footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 -2px 4px rgba(0,0,0,0.4);
+}
+
+#footer a {
+    color: #b30000;
+    text-decoration: none;
+}
+
+#footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    #nav ul {
+        flex-direction: column;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    #nav li a {
+        padding: 12px 20px;
+    }
+}
